@@ -1,0 +1,31 @@
+{
+  "title": "The Twin Occurrence Quest",
+  "description": "Hany and Sondos challenge you with a puzzle to help sharpen your skills before the contest. You are given a sorted array A. In this array, some numbers can appear more than once. You will receive some queries; for each query, your task is to search for a specified number X and determine both its first and its last occurrence in the array. Report your answer using 1-indexed positions. If X is not found, output -1 -1.",
+  "constraints": {
+    "input": "The first line of input contains two space-separated integers, N and Q, the number of elements in the array and the number of queries, respectively. The second line contains N space-separated integers, representing A_1, A_2, …, A_N. Each of the next Q lines contains a single integer X_j, the number to search for in the array.",
+    "outputs": "For each query, output two space-separated integers on a new line. If X is found, output the 1-indexed position of the first occurrence of X in the array and the 1-indexed position of the last occurrence of X in the array. If X is not found in the array, output -1 -1.",
+    "time_limit": "1000 ms",
+    "memory_limit": "256 MB",
+    "input_constraints": "1 ≤ N, Q ≤ 10^5. A_i ≤ A_{i+1} for all valid i. |A_i| ≤ 10^9 for all i = 1,…,N. |X_j| ≤ 10^9 for all j = 1,…,Q.",
+    "language": "Python"
+  },
+  "examples": [
+    {
+      "input": "8 4
+2 4 4 4 5 8 10 12
+4
+10
+5
+11",
+      "output": "2 4
+7 7
+5 5
+-1 -1"
+    }
+  ],
+  "explanation": [
+ "Suppose the bag contains 2 red marbles, 2 blue and 1 green. Let's say Alex chooses a red one, a blue one, then again a red one and finally the green one. He lies the last time, saying 2 instead of 1. This is not the only possible solution, but there aren't any others with smaller number of marbles.",
+
+"Suppose the bag contains 2 red marbles and 3 blue ones. Alex chooses red, red, blue, blue and blue, lying the third time."
+  ]
+}

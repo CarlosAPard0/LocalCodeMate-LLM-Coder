@@ -1,0 +1,22 @@
+{
+  "title": "Bitonic",
+  "description": "We define a positive bitonic sequence of sum N as a sequence of positive integers S_1, S_2, …, S_k such that ∑*{i=1}^k S_i = N, and there exists an index j satisfying: S_i ≤ S*{i+1} for all 1 ≤ i < j, and S_i ≥ S_{i+1} for all j ≤ i < k. Find the number of distinct positive bitonic sequences with total sum N, for all 1 ≤ N ≤ M, modulo 10^9 + 7. Two bitonic sequences S_1 and S_2 are considered different if they have different lengths, or if there exists an index j′ such that S_1,j′ ≠ S_2,j′.",
+  "constraints": {
+    "input": "The first line of input contains a single integer M",
+    "outputs": "Print the number of distinct positive bitonic sequences for each N (1 menor o igual que N menor o igual que M), modulo 10**9 +7",
+    "time_limit": "1000 ms",
+    "memory_limit": "256 MB",
+    "input_constraints": "1≤M≤3×10 ",
+    "language": "Python"
+  },
+  "examples": [
+    {
+      "input": "5",
+      "output": "1 2 4 8 15 
+"
+    }
+  ],
+  "explanation": [
+ 
+  ]
+}

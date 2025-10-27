@@ -1,0 +1,50 @@
+{
+  "title": "Everything is Random",
+  "description": "Alice recibió de Bob un árbol con $N$ nodos como regalo de cumpleaños; cada nodo tenía un valor escrito en él. Recuerda que un árbol es un grafo no dirigido, conectado y acíclico.Como Bob no sabía qué tipo de árboles le gustaban a Alice, eligió uno uniformemente al azar del conjunto de todos los árboles etiquetados con $N$ nodos.Alice enraizó el árbol en el vértice $1$ y luego realizó las siguientes operaciones:Eligió una permutación de los vértices uniformemente al azar.Para cada nodo $v$ en el árbol (en el orden dado por la permutación), sumó el valor actual del nodo $v$ a todos los nodos en el subárbol de $v$ (incluyendo $v$).Después de terminar todas las operaciones, calculó la suma de los valores escritos en los nodos. Tu tarea es calcular el valor esperado de esta suma.",
+  "constraints": {
+    "input": "La primera línea contiene el número N de nodos.Cada una de las siguientes N-1 líneas contiene dos enteros u y v, lo que significa que hay una arista entre u y v.La última línea contiene N enteros A_1, A_2, $coma$ $punto$ $punto$ $punto$, A_n, donde A_i es el valor escrito inicialmente en el nodo i.",
+    "outputs": "Sea E la respuesta exacta. Se puede probar que E $punto$ n! es un número entero. Imprime el valor de E $punto$ n! módulo 10^9 + 7.",
+    "time_limit": "7500 ms",
+    "memory_limit": "256 MB",
+    "input_constraints": "1 $menor_o_igual$ N $menor_o_igual$ 10^51 $menor_o_igual$ u, v $menor_o_igual$ n0 $menor_o_igual$ A_i $menor_o_igual$ 10^9 + 6, $para_todo$ i $en$ 1, 2, $coma$ $punto$ $punto$ $punto$, n",
+    "language": "Python"
+  },
+  "examples": [
+    {
+      "input": "3
+3 1
+2 3
+1 1 2",
+      "output": "88"
+    },
+    {
+      "input": "5
+3 2
+3 4
+1 3
+1 5
+2 1 3 3 2",
+      "output": "5480"
+    },
+    {
+        "input": "10
+6 2
+1 5
+3 6
+10 3
+4 7
+8 4
+1 8
+10 1
+9 10
+8 20 13 5 17 8 20 8 10 ",
+        "output": "906571513"
+    }
+  ],
+  "explanation": [
+ "Here is the process for the permutation (2,1,3)",
+"(2,1,3): add 1 1 to the subtree of 2 2, new values: 1,2,2 1,2,2 add 1 1 to the subtree of 1 1, new values: 2,3,3 2,3,3 add 3 3 to the subtree of 3 3, new values: 2,6,6 2,6,6",
+"For anyone interested, the trees were generated in the following way:",
+"N_2 numbers between $1$ and $N$ were randomly chosen uniformly and independently (this will represent the Prufer sequence of the generated tree)"
+  ]
+}

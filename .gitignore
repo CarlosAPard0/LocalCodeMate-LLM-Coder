@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+.env
+.idea/
+.vscode/
+*.pyc
+data/embeddings/faiss_index.bin
+data/embeddings/*.npy
+*.log
+history/
